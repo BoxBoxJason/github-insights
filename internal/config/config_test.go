@@ -201,8 +201,6 @@ func TestLoad_InvalidYAML(t *testing.T) {
 
 // TestLoad_NoDefaultConfig verifies that Load("") returns false when no
 // default config exists.
-//
-//nolint:paralleltest // uses t.Chdir which is incompatible with t.Parallel
 func TestLoad_NoDefaultConfig(t *testing.T) {
 	t.Chdir(t.TempDir())
 
@@ -222,8 +220,6 @@ func TestLoad_NoDefaultConfig(t *testing.T) {
 
 // TestLoad_DefaultConfigDiscoveredYAML verifies that config.yaml is
 // auto-discovered.
-//
-//nolint:paralleltest // uses t.Chdir which is incompatible with t.Parallel
 func TestLoad_DefaultConfigDiscoveredYAML(t *testing.T) {
 	dir := t.TempDir()
 
@@ -250,8 +246,6 @@ func TestLoad_DefaultConfigDiscoveredYAML(t *testing.T) {
 
 // TestLoad_DefaultConfigDiscoveredYML verifies that config.yml is
 // auto-discovered.
-//
-//nolint:paralleltest // uses t.Chdir which is incompatible with t.Parallel
 func TestLoad_DefaultConfigDiscoveredYML(t *testing.T) {
 	dir := t.TempDir()
 
