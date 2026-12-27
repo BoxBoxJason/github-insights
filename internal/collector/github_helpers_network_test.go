@@ -61,8 +61,8 @@ func TestSearchIssues_Pagination(t *testing.T) {
 	mux := http.NewServeMux()
 	mux.HandleFunc("/search/issues", func(responseWriter http.ResponseWriter, req *http.Request) {
 		responseWriter.Header().Set("Content-Type", "application/json")
-		responseWriter.Header().Set("X-RateLimit-Remaining", "59")
-		responseWriter.Header().Set("X-RateLimit-Reset", "9999999999")
+		responseWriter.Header().Set("X-Ratelimit-Remaining", "59")
+		responseWriter.Header().Set("X-Ratelimit-Reset", "9999999999")
 
 		page := req.URL.Query().Get("page")
 		if page == "" || page == "1" {

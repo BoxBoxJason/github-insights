@@ -117,9 +117,9 @@ func commentsJSON(id int64, login, body string) string {
 func jsonHandler(body string) http.HandlerFunc {
 	return func(w http.ResponseWriter, _ *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
-		w.Header().Set("X-RateLimit-Limit", "60")
-		w.Header().Set("X-RateLimit-Remaining", "59")
-		w.Header().Set("X-RateLimit-Reset", "9999999999")
+		w.Header().Set("X-Ratelimit-Limit", "60")
+		w.Header().Set("X-Ratelimit-Remaining", "59")
+		w.Header().Set("X-Ratelimit-Reset", "9999999999")
 		_, _ = fmt.Fprint(w, body)
 	}
 }
